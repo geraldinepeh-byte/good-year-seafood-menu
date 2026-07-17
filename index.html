@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f24e2e">
+  <title>Good Year Seafood Village | Menu</title>
+  <meta name="description" content="Browse the Good Year Seafood Village dine-in menu. Fresh seafood, zi char and Pontian Bak Kut Teh in Tampines, Singapore.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <img class="logo" src="assets/logo.png" alt="Good Year Seafood logo">
+      <a class="pill light" href="#menu">View menu</a>
+    </nav>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">好年海鲜村</p>
+      <h1>Good Year Seafood Village</h1>
+      <p class="tagline">Fresh seafood · Zi char · Pontian Bak Kut Teh</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#menu">Browse Menu</a>
+        <a class="btn secondary" href="https://wa.me/6596425800" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="quick-actions">
+      <a href="tel:+6596425800"><span>☎️</span><b>Call</b><small>+65 9642 5800</small></a>
+      <a href="https://maps.app.goo.gl/9xXWY32T6rq8RJDe8?g_st=ic" target="_blank" rel="noopener"><span>📍</span><b>Directions</b><small>15 Tampines Ave</small></a>
+      <a href="https://wa.me/6596425800" target="_blank" rel="noopener"><span>💬</span><b>WhatsApp</b><small>Reserve or enquire</small></a>
+      <a href="Good-Year-Seafood-Menu.pdf" target="_blank"><span>📄</span><b>PDF Menu</b><small>Original menu</small></a>
+    </section>
+
+    <section class="intro wrap">
+      <div>
+        <p class="eyebrow orange">Open daily</p>
+        <h2>11:00 AM – 10:00 PM</h2>
+        <p>15 Tampines Avenue, Singapore 529788</p>
+      </div>
+      <div class="notice">Prices shown are based on the supplied menu. Seasonal seafood prices may change. Please confirm with our staff.</div>
+    </section>
+
+    <section class="featured wrap">
+      <div class="section-heading">
+        <p class="eyebrow orange">Popular picks</p>
+        <h2>Come hungry</h2>
+      </div>
+      <div class="featured-grid">
+        <article><img src="assets/curry-fish-head.png" alt="Curry fish head"><div><span>🔥 Favourite</span><h3>Curry Fish Head</h3><p>Rich, aromatic and perfect for sharing.</p></div></article>
+        <article><img src="assets/black-pepper-crab.png" alt="Black pepper crab"><div><span>🦀 Signature</span><h3>Black Pepper Crab</h3><p>Bold, peppery and packed with flavour.</p></div></article>
+        <article><img src="assets/golden-garlic-pork.png" alt="Golden garlic spiced pork"><div><span>⭐ Must try</span><h3>Golden Garlic Spiced Pork</h3><p>Crispy, garlicky and addictive.</p></div></article>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="wrap">
+        <div class="section-heading menu-heading">
+          <div>
+            <p class="eyebrow orange">Dine-in menu</p>
+            <h2>What are you craving?</h2>
+          </div>
+          <label class="search">
+            <span>🔎</span>
+            <input id="searchInput" type="search" placeholder="Search dishes…">
+          </label>
+        </div>
+        <div id="categoryNav" class="category-nav"></div>
+        <div id="menuContainer"></div>
+        <p id="emptyState" class="empty" hidden>No dishes found. Try another search.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logo.png" alt="" aria-hidden="true">
+    <div>
+      <strong>Good Year Seafood Village</strong>
+      <p>15 Tampines Avenue, Singapore 529788</p>
+      <p>Daily · 11:00 AM – 10:00 PM</p>
+    </div>
+    <div class="footer-links">
+      <a href="tel:+6596425800">Call</a>
+      <a href="https://wa.me/6596425800">WhatsApp</a>
+      <a href="https://maps.app.goo.gl/9xXWY32T6rq8RJDe8?g_st=ic">Directions</a>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:+6596425800">☎️<small>Call</small></a>
+    <a href="#menu">🍽️<small>Menu</small></a>
+    <a href="https://wa.me/6596425800">💬<small>WhatsApp</small></a>
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
